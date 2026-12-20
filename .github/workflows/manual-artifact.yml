@@ -22,7 +22,7 @@ jobs:
           cache-cleanup: always
 
       - name: Gradle build
-        run: bash ./gradlew build
+        run: bash ./gradlew buildDistributableJar
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
